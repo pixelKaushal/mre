@@ -9,7 +9,7 @@ st.title("🎬 AI Movie Recommendation Engine")
 
 @st.cache_resource  
 def load_data():
-    return jb.load('models/similarity_df.pkl') # Matches your jb.dump exactly!
+    return jb.load('models/similarity_df.pkl') 
 
 try:
     similarity_df = load_data()
